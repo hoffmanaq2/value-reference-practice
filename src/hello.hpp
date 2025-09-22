@@ -1,3 +1,4 @@
-#include <string>
+#pragma once
 
-std::string hello();
+int addOne_value(int x);
+void addOne_reference(int &x);

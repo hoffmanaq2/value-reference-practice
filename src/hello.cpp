@@ -1,5 +1,9 @@
-#include <string>
+#include "../src/hello.hpp"
 
-std::string hello() {
-   return "Hello World!";
+int addOne_value(int x) {
+    return ++x;
+}
+
+void addOne_reference(int &x) {
+    ++x;
 }
